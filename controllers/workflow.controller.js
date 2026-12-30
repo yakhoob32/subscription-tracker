@@ -4,7 +4,6 @@ import dayjs from "dayjs";
 import { createRequire } from "module";
 import { sendReminderEmail } from "../utils/send-email.js";
 import Subscription from "../models/subscription.model.js";
-import { now } from "mongoose";
 
 const require = createRequire(import.meta.url);
 const { serve } = require("@upstash/workflow/express");
